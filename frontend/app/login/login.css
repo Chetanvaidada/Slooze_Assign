@@ -1,0 +1,140 @@
+/* ─── Login wrapper ───────────────────────────────────────────── */
+.login {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8fafc;
+  padding: 0 1rem;
+}
+
+.login__card {
+  width: 100%;
+  max-width: 28rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e2e8f0;
+  background-color: #ffffff;
+  padding: 1.5rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* ─── Brand area ─────────────────────────────────────────────── */
+.login__brand {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.login__logo {
+  height: 2.5rem;
+  width: auto;
+}
+
+.login__heading {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+}
+
+.login__demo-hint {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #1e293b;
+  margin: 0;
+}
+
+/* ─── Form ───────────────────────────────────────────────────── */
+.login__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.login__label {
+  display: block;
+  font-size: 0.875rem;
+}
+
+.login__label-text {
+  color: #1e293b;
+  font-weight: 500;
+}
+
+.login__input {
+  margin-top: 0.25rem;
+  width: 100%;
+  border-radius: 0.25rem;
+  border: 1px solid #cbd5e1;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  box-sizing: border-box;
+  color: #1e293b;
+}
+
+.login__error {
+  border-radius: 0.25rem;
+  background-color: #fef2f2;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  color: #b91c1c;
+}
+
+.login__submit {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  border-radius: 0.25rem;
+  background-color: #2563eb;
+  padding: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #ffffff;
+  transition: background 0.15s;
+}
+
+.login__submit:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}
+
+.login__submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ─── Quick login ────────────────────────────────────────────── */
+.login__quick {
+  margin-top: 1.5rem;
+}
+
+.login__quick-title {
+  margin-bottom: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.login__quick-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.login__quick-btn {
+  border-radius: 0.25rem;
+  border: 1px solid #cbd5e1;
+  background: none;
+  cursor: pointer;
+  padding: 0.375rem 0.5rem;
+  text-align: left;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #0f172a;
+  transition: background 0.15s;
+}
+
+.login__quick-btn:hover {
+  background-color: #f8fafc;
+}

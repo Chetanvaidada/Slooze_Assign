@@ -1,0 +1,109 @@
+/* ─── AppShell Layout ───────────────────────────────────────── */
+.app-shell {
+  min-height: 100vh;
+  background-color: #f8fafc; /* slate-50 */
+  color: #0f172a;            /* slate-900 */
+}
+
+/* ─── Header ────────────────────────────────────────────────── */
+.app-shell__header {
+  border-bottom: 1px solid #e2e8f0; /* slate-200 */
+  background-color: #ffffff;
+}
+
+.app-shell__header-inner {
+  margin: 0 auto;
+  max-width: 48rem; /* max-w-3xl */
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+}
+
+/* ─── Brand ─────────────────────────────────────────────────── */
+.app-shell__brand-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1d4ed8; /* blue-700 */
+  margin: 0;
+}
+
+.app-shell__brand-sub {
+  font-size: 0.75rem;
+  color: #64748b; /* slate-500 */
+  margin: 0;
+}
+
+/* ─── Nav ────────────────────────────────────────────────────── */
+.app-shell__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.app-shell__nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 0.25rem;
+  padding: 0.25rem 0.5rem;
+  text-decoration: none;
+  color: #475569; /* slate-600 */
+  transition: background 0.15s;
+}
+
+.app-shell__nav-link:hover {
+  background-color: #f1f5f9; /* slate-100 */
+}
+
+.app-shell__nav-link--active {
+  background-color: #dbeafe; /* blue-100 */
+  font-weight: 500;
+  color: #1e40af; /* blue-800 */
+}
+
+/* Cart badge pill */
+.app-shell__cart-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.25rem;
+  height: 1.25rem;
+  padding: 0 0.3rem;
+  border-radius: 9999px;
+  background-color: #2563eb; /* blue-600 */
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.app-shell__nav-link--active .app-shell__cart-badge {
+  background-color: #1d4ed8; /* blue-700 */
+}
+
+/* ─── Logout button ──────────────────────────────────────────── */
+.app-shell__logout-btn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-radius: 0.25rem;
+  padding: 0.25rem 0.5rem;
+  color: #475569;
+  font-size: 0.875rem;
+  transition: background 0.15s;
+}
+
+.app-shell__logout-btn:hover {
+  background-color: #f1f5f9;
+}
+
+/* ─── Main content ───────────────────────────────────────────── */
+.app-shell__main {
+  margin: 0 auto;
+  max-width: 48rem;
+  padding: 1.5rem 1rem;
+}
