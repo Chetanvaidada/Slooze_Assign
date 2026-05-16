@@ -38,6 +38,6 @@ Health check: `GET /api/health`
 | Variable | Default |
 |----------|---------|
 | `PORT` (API) | `3000` |
-| `JWT_SECRET` | `acacijapacsppasckanjbaiucbuoa` |
+| `JWT_SECRET` | `Your - JWT - Secret` |
 | `NEXT_PUBLIC_API_URL` | `http://localhost:3000/api` |
 
